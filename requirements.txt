@@ -1,0 +1,15 @@
+# Requirements for Nike Store
+
+# Node.js and npm are required. Use the following npm packages:
+
+react
+react-dom
+vite
+tailwindcss
+postcss
+
+# To install all dependencies, run:
+# npm install
+
+# For development, use:
+# npm run dev
